@@ -1,0 +1,7 @@
+# Install Picamera2 and I2C system bindings with apt, not pip.
+# PyTorch/Ultralytics compatibility on Raspberry Pi OS must be checked first.
+ultralytics
+numpy
+opencv-python
+smbus2
+gpiozero

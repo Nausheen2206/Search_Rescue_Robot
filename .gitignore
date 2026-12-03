@@ -6,3 +6,24 @@ dataset/
 dataset_processed/
 *.pyc
 .env
+
+# Local Python caches and test artifacts
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local backup and sample media
+search-rescue-robot-backup/
+test_media/
+
+# Runtime-generated output; retain the directories in Git
+logs/*
+!logs/.gitkeep
+results/*
+!results/.gitkeep
+test_images/*
+!test_images/.gitkeep
+
+# Include the checkpoint configured for the robot application
+!models/yolo11n_v2_best.pt
